@@ -40,7 +40,7 @@ Personally, I had very little experience in graphics programming prior to this p
 
 <img src="/assets/img/projects/cloud_rendering/raymarched_sdf.jpg" alt="First ray marched SDF in the engine"/>
 
-*Placeholder.* I started by ray marching simple signed distance fields in a compute shader to get the pipeline working, then moved to marching through a voxel grid of cloud density, taking light samples towards the sun at each step.
+I started by ray marching simple signed distance fields in a compute shader to get the pipeline working, then moved to marching through a voxel grid of cloud density, taking light samples towards the sun (a simple directional light) at each step. [Inigo Quilez](https://iquilezles.org/articles/distfunctions/) was a great source of inspiration for this direction. I wanted to use SDFs as a form of high level optimizations at first until I discovered a simpler and more common way to handle early out checks for primary ray hits, which brings up another important source of inspiration and [guidance](https://raytracing.github.io/books/RayTracingInOneWeekend.html#addingasphere/ray-sphereintersection).
 
 </fieldset>
 
